@@ -2,7 +2,7 @@
   "id": "RndSlimeMod",
   "name": "Random Slime Mod",
   "author": "Gendosik",
-  "version": "1.1.0",
+  "version": "1.2.1",
   "description": "The mod adds a slime, a plort, upgrades, and a fruit, as well as a luck mechanic affecting a different slime and plort within the chicken multiplier.\nHave fun :D",
   "assembly": "RndSlimeMod.dll"
 }
